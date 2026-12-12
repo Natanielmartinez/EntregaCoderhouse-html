@@ -1,0 +1,628 @@
+
+/* ===== Fuente y Color ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Catamaran:wght@100..900&display=swap');
+
+:root {
+    --fondo-primario: #121421;
+    --fondo-secundario: hsl(200, 20%, 94%);
+    --fondo-terciario: hsl(199, 27%, 88%);
+    --texto-primario: #E6E6E6;
+    --texto-secundario: rgb(0, 0, 0);
+    --acento: #c9a351;
+    --subtitulo: hsl(199, 27%, 20%);
+}
+  
+* { box-sizing: border-box; }
+
+.contenedor {
+   max-width: auto;
+    margin: 0 auto;
+    background-color: var(--fondo-secundario);
+}
+
+.nombre-empresa {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.marmoleria-contenido {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.marmoleria-contenido figure,
+.textodivision {
+    flex: 1;
+    margin: 0;
+}
+.bodyindex {
+    margin: 0;
+    background-color: var(--fondo-secundario);
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 100%;
+    min-height: 100vh;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.headerindex {
+    font-family: "Asap", sans-serif;
+    display: flex;
+    background-color: var(--fondo-primario);
+    color: var(--texto-primario);
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+nav ul {
+    font-family: "Asap", sans-serif;
+    color: var(--texto-primario);
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    background-color: var(--fondo-primario);
+    cursor: pointer;
+    
+}
+
+nav a:hover {
+    background-color: var(--acento);
+    color: var(--texto-secundario);
+    
+}
+
+nav a {
+    color: var(--texto-primario);
+    text-decoration: none;
+    transition: .2s ease;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.mainindex {
+    min-height: 100vh;
+    position: relative;
+    background-color: var(--fondo-secundario);
+}
+
+.maincatalogo {
+    padding: 20px;
+}
+
+.maincatalogo img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform  0.5s ease;
+}
+
+.maincatalogo img:hover {
+    transform: scale(1.05);
+}
+
+.materialescolumna {
+    display: flex;
+    gap: 10px;
+}
+
+.maincontacto h2 {
+    font-family: "Asap", sans-serif;
+    color: var(--subtitulo);
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    text-align: center;    
+}
+
+
+.maincontacto li {
+    font-family: "Catamaran", sans-serif;
+    font-size: 1.25rem;
+    padding: 10px;
+}
+
+.contactogrid input, .contactogrid select, .contactogrid textarea {
+    padding: 10px;
+    font-family: "Catamaran", sans-serif;
+    font-size: 1rem;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.contactogrid input[type="submit"] {
+    background-color: var(--fondo-primario);
+    border: none;
+    color: var(--texto-primario);
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.contactogrid input[type="submit"]:hover, .contactogrid input[type="submit"]:focus {
+    background-color: var(--acento);
+    color: var(--fondo-primario);
+}
+
+
+.contactogrid label {
+    font-family: "Catamaran", sans-serif;
+    font-size: 1rem;
+}
+
+.tarjeta {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    border-radius: 10px;
+    background-color: var(--fondo-terciario);
+    padding: 20px;
+}
+
+.contactogrid {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contactogrid section {
+    flex: 2;
+}
+
+.contactogrid aside {
+    font-family: "Catamaran", sans-serif;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.mapa {
+    border-radius: 10px;
+    height: 250px;
+    border: 1px transparent;
+    margin-top: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.contactogrid div {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+} 
+
+.contactogrid a {
+    font-family: "Catamaran", sans-serif;
+    color: var(--texto-primario);
+    text-decoration: none;
+    border: 1px solid var(--fondo-primario);
+    background-color: var(--fondo-primario);
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: 600;
+    transition: 0.2s ease;
+    display: inline-block;
+}
+
+.contactogrid aside a:hover, .contactogrid aside a:focus {
+    background-color: var(--acento);
+    border: 1px solid var(--acento);
+    color: var(--texto-secundario);
+}
+
+.contactogrid form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sectionvid {
+    width: 100%;
+    position: relative;
+}
+
+.vidbackground {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.capa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+
+.sectionindex1,
+.quehacemos {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+
+.sectionindex1 {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.bienvenida {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 50px;
+    align-items: start;
+}
+
+.bienvenida figure {
+    grid-column: 1 / -1;   
+    margin: 0;
+}
+
+.muestras {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.bienvenida .texto {
+    text-align: left;
+    font-size: 1.15rem;
+    margin: 0;
+}
+
+
+.divpiedra {
+    font-family: "Asap", sans-serif;
+    position: absolute;
+    top: 50%;
+    color: var(--texto-primario);
+    text-align: center;
+    width: 100%;
+    z-index: 1;
+}
+
+.divpiedra h1 {
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+.mainnosotros {
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-direction: column;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.mainnosotros .tarjeta {
+    border-left: 4px solid var(--acento);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mainnosotros .tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.mainnosotros .texto {
+    text-align: left;
+}
+
+.mainnosotros h2 {
+    font-family: "Asap", sans-serif;
+    color: var(--subtitulo);
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    text-align: center;  
+}
+
+.mainnosotros .divisionart-invertido {
+    border-left: none;
+    flex-direction: row-reverse;
+    border-right: 4px solid var(--acento);
+}
+
+.division-nosotros {
+    flex: 1;
+}
+
+.divisionart {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.divisionart ul {
+    list-style: none;
+}
+
+.divisionart figure {
+    flex: 1;
+}
+
+.divisionart img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.dato {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.dato-final {
+    border-bottom: none;
+}
+
+.columnadoble {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.bloques {
+    flex: 5;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.columnadoble aside {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--fondo-primario);
+    border-radius: 15px;
+    border-top: 4px solid var(--acento);
+    box-shadow: 0 15px 15px rgba(0, 0, 0, 0.3);
+}
+
+.maintrabajos {
+    padding-bottom: 40px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.imagenes-galeria {
+    flex: 1 1 400px;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.imagenes-galeria figure {
+    margin: 0;
+}
+
+.lugaresgaleria {
+    position: absolute;
+    width: 100%;
+    background-color: rgb(0 0 0 / 0.5);
+    bottom: 0;
+    left: 0;
+    padding: 15px;
+    color: var(--texto-primario);
+}
+
+.lugaresgaleria .etiqueta-material {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--acento);
+}
+
+.lugaresgaleria h2 {
+    font-family: "Asap", sans-serif;
+    font-size: 1.25rem;
+    color: var(--texto-primario);
+    margin: 0;
+}
+
+.lugaresgaleria p {
+    font-family: "Catamaran", sans-serif;
+    font-size: 1rem;
+    margin: 0;
+}
+
+.galeria img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.imagenes-galeria:hover img {
+    transform: scale(1.05);
+}
+
+.numero {
+    font-family: "Asap", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #c9a351;
+    margin: 0;
+}
+
+.descripcion {
+    font-family: "Catamaran", sans-serif;
+    font-size: 1rem;
+    color: var(--texto-primario);
+    margin: 0;
+}
+
+.titulo {
+    font-family: "Asap", sans-serif;
+    background-color: var(--fondo-secundario);
+    color: var(--subtitulo);
+    font-size: 2rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    align-items: center;
+    gap: 20px;
+    display: flex;
+}
+
+.titulo::before,
+.titulo::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--fondo-primario);
+}
+
+.materialescolumna h2 {
+    font-family: "Asap", sans-serif;;
+    color: var(--subtitulo);
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+    text-align: center;
+}
+
+.materialescolumna ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+
+.materialescolumna li {
+    font-family: "Catamaran", sans-serif;
+    font-size: 1.25rem;
+    padding: 10px;
+}
+
+.materialescolumna section {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.materialescolumna figure {
+    margin-top: auto;
+}
+
+.texto {
+    font-family: "Catamaran", sans-serif;
+    background-color: transparent;
+    color: var(--texto-secundario);
+    text-align:center;
+    font-size: 1.25rem;
+    line-height: 1.7;
+    margin: 0 0 1.2rem;
+}
+
+
+.marmoleria {
+    margin: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    background-color: var(--fondo-terciario);
+}
+
+
+.marmolimg {
+    transition: transform 0.5s ease;
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    align-items: center;
+    background-color: var(--fondo-terciario);
+}
+
+.marmoleria img:hover {
+    transform: scale(1.05);
+    transition: transform 0.5s ease;
+}
+
+.textodivision {
+    font-family: "Catamaran", sans-serif;
+    background-color: var(--fondo-terciario);
+    color: var(--texto-secundario);
+    font-size: 120%;
+
+}
+
+.textodivision h2 {
+    font-family: "Asap", sans-serif;
+    background-color: var(--fondo-terciario);
+    color: var(--texto-secundario);
+    font-size: 2rem;
+}
+
+.textodivision a {
+    text-decoration: none;
+    background: var(--fondo-primario);
+    border: 2px solid var(--fondo-primario);
+    text-align: center;
+    color: var(--texto-primario);
+    padding: .4rem ;
+    letter-spacing: .5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .2s ease;
+    font-weight: 700;
+}
+
+.catalogo:hover, .catalogo:focus {
+    background-color: var(--acento);
+    color: var(--texto-secundario);
+    border: 2px solid var(--acento);
+}
+
+.footerindex {
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    font-family: "Catamaran", sans-serif;
+    background-color: var(--fondo-primario);
+    color: var(--texto-primario);
+    padding: 20px;
+}
+
+.footerindex img {
+    width: auto;
+    height: 40px;
+    margin-right: 10px;
+}

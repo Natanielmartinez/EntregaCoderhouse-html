@@ -4,54 +4,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tinez Marmol</title>
+    <title>Expertos en marmoles y granitos | Marmolería Tinez</title>
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 
-<body>
-    <header>
-        <h1>Marmoleria Tinez</h1>
-        <img src="img/loogo.png" alt="Logo de la empresa" width="150" height="150">
-    </header>
+<body class="bodyindex">
+    <div class="contenedor">
+        <header class="headerindex">
 
-    <main>
-        <section>
-            <h2>Bienvenidos!</h2>
-            <p>Aprendimos el oficio en casa y lo perfeccionamos con décadas de práctica. Hoy seguimos siendo una empresa
-                cercana, con la misma atención personalizada de siempre, pero con procesos más precisos y materiales
-                mejor seleccionados.<p>
-            <p>Cada proyecto es una oportunidad de demostrar lo que somos. Terminaciones impecables, plazos cumplidos y
-                un equipo que se involucra desde la primera consulta hasta la entrega final.</p>
+            <div class="logo">
+                <img src="assets/loogo.png" alt="Logo de la empresa Marmoleria Tinez">
+                <p class="nombre-empresa"> Marmolería Tinez</p>
+            </div>
 
-            <figure>
-                <img src="img/257.jpg" alt="Imagen de marmol oscuro" width="600" height="400">
-            </figure>
-        </section>
-    </main>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="pages/contacto.html">Contacto</a></li>
+                    <li><a href="pages/catalogo.html">Catalogo</a></li>
+                    <li><a href="pages/sobrenosotros.html">Sobre Nosotros</a></li>
+                    <li><a href="pages/trabajosrealizados.html">Trabajos realizados</a></li>
+                </ul>
+            </nav>
 
+        </header>
 
-    <section>
-        <h2>Servicios</h2>
+        <main class="mainindex">
 
-        <p> Ofrecemos una amplia gama de servicios, incluyendo la fabricación de encimeras, revestimientos, esculturas y
-            más. Nos aseguramos de utilizar los mejores materiales y técnicas para garantizar la durabilidad y
-            belleza de cada pieza que creamos.</p>
+            <section class="sectionvid">
+                <div class="divpiedra">
+                    <h1> Desde la montaña hasta tu hogar</h1>
+                </div>
 
-    </section>
+                <video autoplay muted loop class="vidbackground">
+                    <source src="assets/marmolbackground.mp4" type="video/mp4">
+                </video>
 
-    <section>
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="pages/sobrenosotros.html">Sobre nosotros</a></li>
-                <li><a href="pages/contacto.html">Contacto</a></li>
-                <li><a href="pages/trabajosrealizados.html">Trabajos realizados</a></li>
-                <li><a href="pages/materiales.html">Materiales</a></li>
-            </ul>
-        </nav>
-    </section>
+                <div class="capa"></div>
 
-    <footer>
-        <p>2026 Marmoleria Tinez. Todos los derechos reservados.</p> 
-    </footer>
+            </section>
+
+            <section class="sectionindex1">
+
+                <h2 class="titulo">Bienvenidos!</h2>
+                <div class="bienvenida">
+
+                <p class="texto">Aprendimos el oficio en casa y lo perfeccionamos con décadas de práctica. Hoy seguimos
+                    siendo una empresa
+                    cercana, con la misma atención personalizada de siempre, pero con procesos más precisos y materiales
+                    mejor seleccionados. </p>
+                <p class="texto">Cada proyecto es una oportunidad de demostrar lo que somos. Terminaciones impecables,
+                    plazos cumplidos y
+                    un equipo que se involucra desde la primera consulta hasta la entrega final.</p>
+                    
+                    <figure>
+                        <img class="muestras" src="assets/servicios-marmoleria-melide.jpg" alt="placas de marmol y distintos tipos de muestras">
+                    </figure>
+
+                </div>
+            </section>
+
+            <section class="quehacemos">
+
+                <h2 class="titulo"> Que hacemos?</h2>
+                <p class="texto">Acompañamos proyectos desde la idea hasta la instalación final. Trabajamos junto a
+                    arquitectos,
+                    diseñadores, constructoras y desarrolladores, aportando soluciones a medida para proyectos
+                    residenciales, comerciales y desarrollos de gran escala. Al mismo tiempo, ayudamos a quienes están
+                    creando o renovando su propio hogar a transformar una idea en un espacio único. Fabricamos e
+                    instalamos
+                    piezas en mármol, granito, cuarzo y piedra sinterizada, combinando diseño, precisión, técnica y una
+                    ejecución cuidada en cada detalle.</p>
+            </section>
+
+            <section class="marmoleria">
+                <div class="marmoleria-contenido">
+
+                    <figure>
+                        <img class="marmolimg" src="assets/marmoleria.png" alt="Distintos tipos de marmoles">
+                    </figure>
+
+                    <div class="textodivision">
+                        <h2> La piedra que transforma tu espacio</h2>
+                        <p> Ofrecemos una amplia gama de servicios, incluyendo la fabricación de encimeras,
+                            revestimientos,
+                            esculturas y
+                            más. Nos aseguramos de utilizar los mejores materiales y técnicas para garantizar la
+                            durabilidad y
+                            belleza de cada pieza que creamos. Desde piedras naturales hasta superficies compactas de la
+                            más
+                            alta calidad, tenemos aquello que estás buscando para hacer realidad tu proyecto. Descubrí
+                            el amplio
+                            abanico de productos que tenemos para vos.</p>
+
+                        <a class="catalogo" href="./pages/catalogo.html">Ver catalogo</a>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footerindex">
+            <p class="copyright">2026 Marmoleria Tinez. Todos los derechos reservados.</p>
+            <div class="redes">
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="assets/instagram.png" alt="Logo de Instagram">
+                </a>
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="assets/facebook.png" alt="Logo de Facebook">
+                </a>
+            </div>
+        </footer>
+    </div>
 </body>
+
 </html>
