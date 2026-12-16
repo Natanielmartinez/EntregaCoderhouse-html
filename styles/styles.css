@@ -13,10 +13,9 @@
     --subtitulo: hsl(199, 27%, 20%);
 }
   
-* { box-sizing: border-box; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
 .contenedor {
-   max-width: auto;
     margin: 0 auto;
     background-color: var(--fondo-secundario);
 }
@@ -41,6 +40,7 @@
     flex: 1;
     margin: 0;
 }
+
 .bodyindex {
     margin: 0;
     background-color: var(--fondo-secundario);
@@ -70,6 +70,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 10px;
+    border-bottom: 2px solid var(--acento);
 }
 
 nav ul {
@@ -81,7 +82,6 @@ nav ul {
     gap: 20px;
     background-color: var(--fondo-primario);
     cursor: pointer;
-    
 }
 
 nav a:hover {
@@ -106,6 +106,9 @@ nav a {
 
 .maincatalogo {
     padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
 }
 
 .maincatalogo img {
@@ -123,6 +126,12 @@ nav a {
 .materialescolumna {
     display: flex;
     gap: 10px;
+}
+
+.maincontacto {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
 }
 
 .maincontacto h2 {
@@ -174,14 +183,16 @@ nav a {
     border-radius: 10px;
     background-color: var(--fondo-terciario);
     padding: 20px;
+    gap: 30px;
 }
 
 .contactogrid {
     display: flex;
-    gap: 10px;
+    gap: 30px;
     padding: 20px;
     max-width: 1200px;
     margin: 0 auto;
+    width: 100%;
 }
 
 .contactogrid section {
@@ -261,6 +272,7 @@ nav a {
     max-width: 900px;
     margin: 0 auto;
     padding: 60px 20px;
+    padding-top: 40px;
 }
 
 
@@ -501,6 +513,7 @@ nav a {
     align-items: center;
     gap: 20px;
     display: flex;
+    padding-top: 30px;
 }
 
 .titulo::before,
@@ -512,7 +525,7 @@ nav a {
 }
 
 .materialescolumna h2 {
-    font-family: "Asap", sans-serif;;
+    font-family: "Asap", sans-serif;
     color: var(--subtitulo);
     font-size: 1.5rem;
     letter-spacing: 0.05em;
@@ -581,7 +594,10 @@ nav a {
     background-color: var(--fondo-terciario);
     color: var(--texto-secundario);
     font-size: 120%;
+}
 
+.textodivision p {
+    margin-bottom: 30px;
 }
 
 .textodivision h2 {
